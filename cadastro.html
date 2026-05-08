@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>Stream - Cadastro Completo</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-streaming">▶</div>
+            <h1>Crie sua conta</h1>
+            <p>Preencha os dados abaixo para começar a assistir.</p>
+        </header>
+
+        <form action="#" method="post">
+            <!-- SEÇÃO: DADOS PESSOAIS -->
+            <fieldset>
+                <legend>Dados de Acesso</legend>
+                <div class="form-group">
+                    <label for="Nome">Nome Completo:</label>
+                    <input type="text" id="Nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="email@exemplo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senha">Crie uma Senha:</label>
+                        <input type="password" id="senha" name="senha" placeholder="Mínimo 8 caracteres" minlength="8" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- SEÇÃO: ENDEREÇO (Unindo os dois códigos) -->
+            <fieldset>
+                <legend>Endereço de Cobrança</legend>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="CPF">CPF:</label>
+                        <input type="text" id="CPF" name="cpf" placeholder="000.000.000-00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cep">CEP:</label>
+                        <input type="text" id="cep" name="cep" placeholder="00000-000" required class="input-texto">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group" style="flex: 3;">
+                        <label for="rua">Rua:</label>
+                        <input type="text" id="rua" name="rua" required class="input-texto">
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label for="numero">Nº:</label>
+                        <input type="number" id="numero" name="numero" required class="input-texto">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bairro">Bairro:</label>
+                        <input type="text" id="bairro" name="bairro" required class="input-texto">
+                    </div>
+                    <div class="form-group">
+                        <label for="cidade">Cidade:</label>
+                        <input type="text" id="cidade" name="cidade" required class="input-texto">
+                    </div>
+                    <div class="form-group" style="flex: 0.5;">
+                        <label for="estado">UF:</label>
+                        <input type="text" id="estado" name="estado" maxlength="2" required class="input-texto">
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- SEÇÃO: PAGAMENTO -->
+            <fieldset>
+                <legend>Plano e Pagamento</legend>
+                <div class="form-group">
+                    <label for="plano">Escolha seu Plano:</label>
+                    <select name="plano" id="plano" required>
+                        <option value="mobile">Mobile (Smartphone/Tablet) - R$ 18,90</option>
+                        <option value="padrao" selected>Padrão (Full HD + 2 telas) - R$ 34,90</option>
+                        <option value="premium">Premium (4K + HDR + 4 telas) - R$ 52,90</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group" style="flex: 2;">
+                        <label for="num">Número do Cartão:</label>
+                        <input type="text" id="num" name="cartao_num" placeholder="0000 0000 0000 0000" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label for="cvv">CVV:</label>
+                        <input type="text" id="cvv" name="cartao_cvv" placeholder="123" maxlength="3" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn-submit">Assinar Agora</button>
+        </form>
+        
+        <footer>
+            <p>Dúvidas? <a href="#">Acesse nossa Central de Ajuda.</a></p>
+        </footer>
+    </div>
+</body>
+</html>
